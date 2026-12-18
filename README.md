@@ -1,0 +1,29 @@
+# AI/ML Test Lab
+
+Daily, small, tested AI/ML and Data Engineering experiments by Muhammad Mashal Hadi.
+
+Har roz ek chhota experiment, ek test, aur Roman Urdu mein ek short note.
+Goal: 31 January 2027 tak apna AI/ML test system banana — sirf parhna nahi,
+code likh kar, test kar ke, samajhna.
+
+## Structure
+
+- `experiments/` — har din ka chhota, runnable experiment
+- `tests/` — har experiment ka test, taake result guess na ho, prove ho
+- `notes/` — Roman Urdu mein roz ka note: aaj kya seekha
+
+## Experiments
+
+| Day | Topic | Note |
+|-----|-------|------|
+| 01 | Data Leakage: scaler ko train data par fit karo, poori data par nahi | [notes/day-01-data-leakage.md](notes/day-01-data-leakage.md) |
+
+## Run
+
+```bash
+python3 -m unittest discover -s tests -v
+python3 experiments/day01_data_leakage.py
+```
+
+No external dependencies — sirf Python standard library, taake har experiment
+kahin bhi, bina setup ke chal jaye.
