@@ -19,6 +19,7 @@ code likh kar, test kar ke, samajhna.
 | 01 | Data Leakage: scaler ko train data par fit karo, poori data par nahi | [notes/day-01-data-leakage.md](notes/day-01-data-leakage.md) |
 | 02 | Train/Test Split: shuffle + seed, aur stratified split se class ratio mehfooz | [notes/day-02-train-test-split.md](notes/day-02-train-test-split.md) |
 | 03 | Overfitting: degree barhi to train error gira, test error 460 guna barh gaya | [notes/day-03-overfitting.md](notes/day-03-overfitting.md) |
+| 04 | Precision/Recall: 95% accuracy, 0 recall — accuracy ka dhoka aur threshold trade-off | [notes/day-04-precision-recall.md](notes/day-04-precision-recall.md) |
 
 ## Run
 
