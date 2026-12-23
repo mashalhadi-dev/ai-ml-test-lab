@@ -20,6 +20,7 @@ code likh kar, test kar ke, samajhna.
 | 02 | Train/Test Split: shuffle + seed, aur stratified split se class ratio mehfooz | [notes/day-02-train-test-split.md](notes/day-02-train-test-split.md) |
 | 03 | Overfitting: degree barhi to train error gira, test error 460 guna barh gaya | [notes/day-03-overfitting.md](notes/day-03-overfitting.md) |
 | 04 | Precision/Recall: 95% accuracy, 0 recall — accuracy ka dhoka aur threshold trade-off | [notes/day-04-precision-recall.md](notes/day-04-precision-recall.md) |
+| 05 | Confusion Matrix: accuracy 73%, lekin asal masla bird ko dog kehna hai | [notes/day-05-confusion-matrix.md](notes/day-05-confusion-matrix.md) |
 
 ## Run
 
