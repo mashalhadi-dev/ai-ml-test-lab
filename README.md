@@ -21,6 +21,7 @@ code likh kar, test kar ke, samajhna.
 | 03 | Overfitting: degree barhi to train error gira, test error 460 guna barh gaya | [notes/day-03-overfitting.md](notes/day-03-overfitting.md) |
 | 04 | Precision/Recall: 95% accuracy, 0 recall — accuracy ka dhoka aur threshold trade-off | [notes/day-04-precision-recall.md](notes/day-04-precision-recall.md) |
 | 05 | Confusion Matrix: accuracy 73%, lekin asal masla bird ko dog kehna hai | [notes/day-05-confusion-matrix.md](notes/day-05-confusion-matrix.md) |
+| 06 | Cross-Validation: ek split 100% ka dhoka, 5-fold mean 95% ± 10% asal tasveer | [notes/day-06-cross-validation.md](notes/day-06-cross-validation.md) |
 
 ## Run
 
