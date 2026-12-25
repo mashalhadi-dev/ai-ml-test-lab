@@ -22,6 +22,7 @@ code likh kar, test kar ke, samajhna.
 | 04 | Precision/Recall: 95% accuracy, 0 recall — accuracy ka dhoka aur threshold trade-off | [notes/day-04-precision-recall.md](notes/day-04-precision-recall.md) |
 | 05 | Confusion Matrix: accuracy 73%, lekin asal masla bird ko dog kehna hai | [notes/day-05-confusion-matrix.md](notes/day-05-confusion-matrix.md) |
 | 06 | Cross-Validation: ek split 100% ka dhoka, 5-fold mean 95% ± 10% asal tasveer | [notes/day-06-cross-validation.md](notes/day-06-cross-validation.md) |
+| 07 | Feature Scaling: income ke 100 rupay age ke 29 saal ko hara gaye, z-score ne theek kiya | [notes/day-07-feature-scaling.md](notes/day-07-feature-scaling.md) |
 
 ## Run
 
