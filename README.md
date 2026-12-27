@@ -24,6 +24,7 @@ code likh kar, test kar ke, samajhna.
 | 06 | Cross-Validation: ek split 100% ka dhoka, 5-fold mean 95% ± 10% asal tasveer | [notes/day-06-cross-validation.md](notes/day-06-cross-validation.md) |
 | 07 | Feature Scaling: income ke 100 rupay age ke 29 saal ko hara gaye, z-score ne theek kiya | [notes/day-07-feature-scaling.md](notes/day-07-feature-scaling.md) |
 | 08 | Encoding: label encoding ne shehron ko jhooti tartib di, one-hot ne har jora barabar faasle par khara kiya | [notes/day-08-encoding.md](notes/day-08-encoding.md) |
+| 09 | Missing Values: 0 bharne se mean 38 se 27 gir gaya, median train se seekh kar bharna sahi hal | [notes/day-09-missing-values.md](notes/day-09-missing-values.md) |
 
 ## Run
 
