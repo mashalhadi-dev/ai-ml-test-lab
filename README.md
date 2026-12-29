@@ -26,6 +26,7 @@ code likh kar, test kar ke, samajhna.
 | 08 | Encoding: label encoding ne shehron ko jhooti tartib di, one-hot ne har jora barabar faasle par khara kiya | [notes/day-08-encoding.md](notes/day-08-encoding.md) |
 | 09 | Missing Values: 0 bharne se mean 38 se 27 gir gaya, median train se seekh kar bharna sahi hal | [notes/day-09-missing-values.md](notes/day-09-missing-values.md) |
 | 10 | Class Imbalance: 95% accuracy, 0 fraud pakra — balanced accuracy 50% ne dhoka khola | [notes/day-10-class-imbalance.md](notes/day-10-class-imbalance.md) |
+| 11 | Bias-Variance: degree 1 ka bias² 0.107, degree 9 ka variance 3 guna — degree 2 ka total error sab se kam | [notes/day-11-bias-variance.md](notes/day-11-bias-variance.md) |
 
 ## Run
 
