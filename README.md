@@ -28,6 +28,7 @@ code likh kar, test kar ke, samajhna.
 | 10 | Class Imbalance: 95% accuracy, 0 fraud pakra — balanced accuracy 50% ne dhoka khola | [notes/day-10-class-imbalance.md](notes/day-10-class-imbalance.md) |
 | 11 | Bias-Variance: degree 1 ka bias² 0.107, degree 9 ka variance 3 guna — degree 2 ka total error sab se kam | [notes/day-11-bias-variance.md](notes/day-11-bias-variance.md) |
 | 12 | Learning Rate: lr 0.01 ko 283 qadam, lr 0.1 ko 26 — aur lr 1.1 par loss phat gaya | [notes/day-12-learning-rate.md](notes/day-12-learning-rate.md) |
+| 13 | Regularization: bina sazaa weight 2.4 (noise yaad), lambda 1.5 par wapas 2.0 aur test MSE 0 | [notes/day-13-regularization.md](notes/day-13-regularization.md) |
 
 ## Run
 
