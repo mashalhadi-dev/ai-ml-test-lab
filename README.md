@@ -30,6 +30,7 @@ code likh kar, test kar ke, samajhna.
 | 12 | Learning Rate: lr 0.01 ko 283 qadam, lr 0.1 ko 26 — aur lr 1.1 par loss phat gaya | [notes/day-12-learning-rate.md](notes/day-12-learning-rate.md) |
 | 13 | Regularization: bina sazaa weight 2.4 (noise yaad), lambda 1.5 par wapas 2.0 aur test MSE 0 | [notes/day-13-regularization.md](notes/day-13-regularization.md) |
 | 14 | Pipelines: imputer → scaler → model ek dabbe mein, train numbers jamay — x=1000 bhi unhein na badal saka | [notes/day-14-pipelines.md](notes/day-14-pipelines.md) |
+| 15 | Data Validation: 10 rows mein 6 kharab wajah ke saath ruki — age -5, income "60k", sheher "Lahor", duplicate id | [notes/day-15-data-validation.md](notes/day-15-data-validation.md) |
 
 ## Run
 
